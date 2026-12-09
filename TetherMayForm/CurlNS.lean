@@ -22,7 +22,10 @@ open scoped ContDiff
 /-- `C^∞` (exponent `∞`) is enough for the symmetry of second derivatives over `ℝ`. -/
 theorem minSmoothness_two_le_infty : minSmoothness ℝ 2 ≤ (∞ : WithTop ℕ∞) := by
   rw [minSmoothness_of_isRCLikeNormedField]
-  exact_mod_cast le_top
+  have h : ((2 : ℕ∞) : WithTop ℕ∞) ≤ ((⊤ : ℕ∞) : WithTop ℕ∞) := WithTop.coe_le_coe.2 le_top
+  first
+  | exact h
+  | exact_mod_cast h
 
 abbrev Sm (v : R3 → R3) : Prop := ContDiff ℝ ∞ v
 
