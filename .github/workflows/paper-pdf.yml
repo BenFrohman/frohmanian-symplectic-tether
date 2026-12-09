@@ -20,7 +20,7 @@ jobs:
       - name: Install TeX Live
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended texlive-science poppler-utils
+          sudo apt-get install -y --no-install-recommends texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended texlive-science lmodern poppler-utils
       - name: The tex is the locked paper (sha256 equals TRUTH_GATE.lock paper_sha256)
         run: |
           expected=$(python3 -c 'import json; print(json.load(open("TRUTH_GATE.lock"))["paper_sha256"])')
