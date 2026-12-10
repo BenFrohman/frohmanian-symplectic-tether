@@ -1,13 +1,12 @@
 cff-version: 1.2.0
 message: If you use this work, please cite it using the metadata below.
-title: 'The Frohmanian Symplectic Tether T: Written Proofs Companion to the Lean 4
-  Formalization'
+title: 'The Frohmanian Symplectic Tether T: Written Proofs Companion to the Lean 4 Formalization'
 authors:
-- family-names: Frohman
-  given-names: Benjamin Stanley
-  alias: "B.S. Frohman"
-  email: frohmanbenjamin@gmail.com
-  orcid: https://orcid.org/0009-0006-7068-3718
+  - family-names: Frohman
+    given-names: Benjamin Stanley
+    alias: "B.S. Frohman"
+    email: frohmanbenjamin@gmail.com
+    orcid: https://orcid.org/0009-0006-7068-3718
 license: Apache-2.0
 repository-code: https://github.com/BenFrohman/frohmanian-symplectic-tether
 version: v1.1.0
@@ -16,3 +15,6 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.23959183
     description: "Zenodo record of companion.pdf"
+  - type: doi
+    value: 10.5281/zenodo.23942463
+    description: 'Zenodo concept DOI (all versions): The Frohmanian Symplectic Tether T: Written Proofs Companion to the Lean 4 Formalization'
