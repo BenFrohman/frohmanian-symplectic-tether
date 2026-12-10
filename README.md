@@ -4,6 +4,17 @@
 
 [![lean.yml](https://github.com/BenFrohman/frohmanian-symplectic-tether/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/BenFrohman/frohmanian-symplectic-tether/actions/workflows/lean.yml)
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run48296779190-62c1bee7/](certificates/kernel-certificate-run48296779190-62c1bee7/) holds the unmodified CI artifact from [run 48296779190](https://github.com/BenFrohman/frohmanian-symplectic-tether/actions/runs/48296779190) on commit `62c1bee7` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.30.0-rc1`
+- `Build completed successfully (2683 jobs).`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 387 theorems in 23 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 24 of 24 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 43937889337) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `8bbc8b9`, `leanprover/lean4:v4.30.0-rc1`. `lake build` passes; the sorry/axiom scan finds 0 hits; **382 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 24 of 24 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/frohmanian-symplectic-tether/actions/runs/43937889337)).
