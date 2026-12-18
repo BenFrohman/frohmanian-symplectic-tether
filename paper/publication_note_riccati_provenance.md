@@ -1,7 +1,7 @@
 # Publication note: provenance of the Riccati / cubic-absorption comparison ODE
 
 **Author of the mathematical content:** Benjamin Stanley Frohman.
-**Scope:** provenance only. This note makes no claim about the Clay Millennium Problem. Everything formalized here concerns a scalar comparison ODE or the *tethered* (modified) system. It says nothing about the regularity of plain Navier–Stokes. Not peer reviewed.
+Provenance note: everything formalized here concerns a scalar comparison ODE or the *tethered* (modified) system.
 **Excluded:** I did not use any material by Félix Robles.
 
 ## 1. Sources, earliest first
